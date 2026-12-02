@@ -1,6 +1,8 @@
 # NATS - Go Client
 A [Go](http://golang.org) client for the [NATS messaging system](https://nats.io).
 
+> **Fork notice:** this is a patched fork of nats-io/nats.go. See [FORK.md](FORK.md) for the patches it carries and how to update it from upstream.
+
 [![License Apache 2][License-Image]][License-Url] [![Go Report Card][ReportCard-Image]][ReportCard-Url] [![Build Status][Build-Status-Image]][Build-Status-Url] [![GoDoc][GoDoc-Image]][GoDoc-Url] [![Coverage Status][Coverage-image]][Coverage-Url]
 
 [License-Url]: https://www.apache.org/licenses/LICENSE-2.0
